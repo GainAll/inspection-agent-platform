@@ -1,0 +1,24 @@
+# Build artifacts & dependencies
+backend/target/
+frontend/node_modules/
+frontend/dist/
+*.class
+*.jar
+__pycache__/
+*.pyc
+.venv/
+
+# Runtime logs & PIDs
+*.log
+.*.pid
+.DS_Store
+
+# Generated evaluation datasets (re-creatable via eval/prepare_datasets.py)
+eval/datasets/
+
+# Local personal study & interview notes (do not publish)
+RESUME_AND_INTERVIEW.md
+面试作战手册-*.md
+面试精选*.md
+*备考手册*.html
+智能巡检Agent三层架构与排障流程.jpg
